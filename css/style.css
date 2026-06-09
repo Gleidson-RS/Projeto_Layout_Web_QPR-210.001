@@ -1,37 +1,8 @@
-* {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-}
 
-body {
-    font-family: Arial, sans-serif;
-    background: linear-gradient(135deg, #e0f7fa, #ffffff);
-    color: #ff1313;
-    min-height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 20px;
-}
-
-#geral {
-    background: rgba(219, 219, 219, 0.95);
-    border: 1px solid #02e1ff;
-    border-radius: 32px;
-    padding: 30px;
-    width: 200%;
-    max-width: 310px;
-    box-shadow: 0 19px 35px rgba(0, 0, 0, 0.1);
-}
-
-h3 {
-    margin-bottom: 18px;
-    color: #00a18f;
-    text-align: center;
-}
-
-#geral p {
-    line-height: 1.8;
-    color: #ff0000;
+#geral{
+width: 600px;
+min-height: 800px;
+background-color: #18cfc0;
+margin: 20px auto;
+padding: 20px;
 }
