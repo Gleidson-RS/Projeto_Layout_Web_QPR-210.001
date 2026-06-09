@@ -15,10 +15,12 @@ h3{
 
 label{
     display: block;
+    color: #002fff;
     margin-top: 5px 0px;
 }
 
 input{
     display: block;
+    color: #000000;
     margin: 10px 0px;
 }
