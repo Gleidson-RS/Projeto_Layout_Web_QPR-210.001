@@ -12,3 +12,13 @@ h3{
     text-transform: uppercase;
     color: #ff0000;
 }
+
+label{
+    display: block;
+    margin-top: 5px 0px;
+}
+
+input{
+    display: block;
+    margin: 10px 0px;
+}
